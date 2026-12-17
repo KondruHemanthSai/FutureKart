@@ -1,0 +1,1 @@
+ALTER TABLE vehicle_gps_logs MODIFY COLUMN speed_kmph DECIMAL(6, 2) NULL DEFAULT NULL;

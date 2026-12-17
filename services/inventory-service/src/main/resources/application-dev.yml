@@ -1,0 +1,11 @@
+app:
+  seed-demo: true
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/futurekart?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${MYSQL_USER:futurekart}
+    password: ${MYSQL_PASSWORD:futurekart123}
+
+service-trust:
+  token: ${SERVICE_TRUST_TOKEN:FutureKartLocalServiceTrustOnly-rotate-before-deployment-2026}

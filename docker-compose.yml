@@ -1,0 +1,22 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: futurekart-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword123
+      MYSQL_DATABASE: futurekart
+      MYSQL_USER: futurekart
+      MYSQL_PASSWORD: futurekart123
+    ports:
+      - "3306:3306"
+    volumes:
+      - futurekart_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ufuturekart", "-pfuturekart123"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  futurekart_mysql_data:

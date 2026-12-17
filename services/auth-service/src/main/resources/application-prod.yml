@@ -1,0 +1,10 @@
+app:
+  seed-demo: ${SEED_DEMO:false}
+
+spring:
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    com.futurekart: INFO

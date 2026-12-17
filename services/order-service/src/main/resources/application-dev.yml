@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/futurekart?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${MYSQL_USER:futurekart}
+    password: ${MYSQL_PASSWORD:futurekart123}
+
+gateway:
+  webhook-secret: ${PAYMENT_WEBHOOK_SECRET:FutureKartLocalDevWebhookOnly-rotate-before-deployment-2026}
+
+payments:
+  simulation-enabled: true
+
+service-trust:
+  token: ${SERVICE_TRUST_TOKEN:FutureKartLocalServiceTrustOnly-rotate-before-deployment-2026}

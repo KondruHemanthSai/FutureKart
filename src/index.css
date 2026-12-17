@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 234 89% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 94%;
+    --secondary-foreground: 222 47% 11%;
+
+    --success: 152 69% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 220 14% 95%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 220 14% 94%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 86%;
+    --ring: 234 89% 56%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 25% 22%;
+    --sidebar-primary: 234 89% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 234 89% 96%;
+    --sidebar-accent-foreground: 234 89% 48%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 234 89% 56%;
+
+    --chart-1: 234 89% 56%;
+    --chart-2: 152 69% 36%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 262 60% 55%;
+    --chart-5: 0 72% 51%;
+
+    --shadow-soft: 0 1px 2px 0 hsl(222 47% 11% / 0.04);
+    --shadow-medium: 0 4px 12px -2px hsl(222 47% 11% / 0.07);
+    --shadow-strong: 0 10px 25px -5px hsl(222 47% 11% / 0.1);
+
+    --transition-smooth: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 222 36% 7%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 28% 10%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 28% 11%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 234 89% 65%;
+    --primary-foreground: 222 36% 7%;
+
+    --secondary: 222 22% 16%;
+    --secondary-foreground: 210 40% 96%;
+
+    --success: 152 60% 45%;
+    --success-foreground: 222 36% 7%;
+
+    --muted: 222 22% 15%;
+    --muted-foreground: 215 20% 62%;
+
+    --accent: 222 22% 17%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 72% 58%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 222 20% 18%;
+    --input: 222 20% 22%;
+    --ring: 234 89% 65%;
+
+    --sidebar-background: 222 32% 9%;
+    --sidebar-foreground: 215 25% 82%;
+    --sidebar-primary: 234 89% 65%;
+    --sidebar-primary-foreground: 222 36% 7%;
+    --sidebar-accent: 234 50% 16%;
+    --sidebar-accent-foreground: 234 89% 74%;
+    --sidebar-border: 222 22% 16%;
+    --sidebar-ring: 234 89% 65%;
+
+    --chart-1: 234 89% 65%;
+    --chart-2: 152 60% 48%;
+    --chart-3: 38 92% 58%;
+    --chart-4: 262 65% 65%;
+    --chart-5: 0 72% 60%;
+
+    --shadow-soft: 0 1px 2px 0 hsl(0 0% 0% / 0.25);
+    --shadow-medium: 0 4px 12px -2px hsl(0 0% 0% / 0.35);
+    --shadow-strong: 0 10px 25px -5px hsl(0 0% 0% / 0.45);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin-left: 0 !important;
+    padding: 0 !important;
+  }
+}

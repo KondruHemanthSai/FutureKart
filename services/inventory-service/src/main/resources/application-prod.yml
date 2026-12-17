@@ -1,0 +1,2 @@
+app:
+  seed-demo: ${SEED_DEMO:false}
